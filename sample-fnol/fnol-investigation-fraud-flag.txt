@@ -1,0 +1,31 @@
+AUTOMOBILE LOSS NOTICE
+Date: 01/20/2025
+
+POLICY INFORMATION
+Policy Number: AUTO-2025-33876
+Policyholder Name: David R. Martinez
+Effective Dates: 11/01/2024 - 10/31/2025
+
+INCIDENT INFORMATION
+Date of Loss: 01/18/2025
+Time of Loss: 2:15 AM
+Location: Intersection of Oak Street and 5th Avenue, Riverside, CA 92501
+Description: Claimant reports a multi-vehicle collision at an intersection. However, witness accounts are inconsistent with the claimant's version of events. The damage pattern appears staged and does not match the described collision dynamics. The claimant's account contains inconsistent details regarding the sequence of events and vehicle positions at the time of impact. Multiple prior claims on file within the past 12 months.
+
+Police Report Number: RPD-2025-1547
+
+INVOLVED PARTIES
+Claimant: David R. Martinez
+Third Parties: Jennifer L. Thompson, Unknown driver (fled scene)
+Contact Details: David Martinez - (951) 555-0389, d.martinez@email.com; Jennifer Thompson - (951) 555-0412
+
+ASSET DETAILS
+Asset Type: Automobile
+Asset ID (VIN): 5YJSA1E26MF123456
+Make/Model: 2021 Tesla Model 3
+Estimated Damage: 18500.00
+
+CLAIM INFORMATION
+Claim Type: collision
+Attachments: Police report, photos (6), dashcam footage
+Initial Estimate: 22000.00

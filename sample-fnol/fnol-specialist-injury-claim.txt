@@ -1,0 +1,31 @@
+AUTOMOBILE LOSS NOTICE
+Date: 01/25/2025
+
+POLICY INFORMATION
+Policy Number: AUTO-2025-55190
+Policyholder Name: Emily A. Rodriguez
+Effective Dates: 03/01/2024 - 02/28/2025
+
+INCIDENT INFORMATION
+Date of Loss: 01/22/2025
+Time of Loss: 5:30 PM
+Location: Highway 101 Southbound near Exit 42, San Jose, CA 95112
+Description: Insured vehicle was rear-ended while stopped in traffic during evening rush hour. The at-fault vehicle was traveling at approximately 35 mph at the time of impact. The insured driver and one passenger sustained injuries including whiplash, lower back pain, and a possible concussion. Both were transported to Regional Medical Center via ambulance for evaluation and treatment.
+
+Police Report Number: SJPD-2025-0736
+
+INVOLVED PARTIES
+Claimant: Emily A. Rodriguez
+Third Parties: James P. O'Brien (at-fault driver, insured by StateFarm)
+Contact Details: Emily Rodriguez - (408) 555-0198, emily.rod@email.com; James O'Brien - (408) 555-0734; Passenger: Maria L. Rodriguez - (408) 555-0199
+
+ASSET DETAILS
+Asset Type: Automobile
+Asset ID (VIN): WBAPH5C55BA271543
+Make/Model: 2019 BMW 3 Series
+Estimated Damage: 12000.00
+
+CLAIM INFORMATION
+Claim Type: injury
+Attachments: Police report, ambulance report, medical records (preliminary), photos (8), witness statement from following vehicle driver
+Initial Estimate: 45000.00

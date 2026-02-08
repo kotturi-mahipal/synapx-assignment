@@ -1,0 +1,31 @@
+AUTOMOBILE LOSS NOTICE
+Date: 01/15/2025
+
+POLICY INFORMATION
+Policy Number: AUTO-2025-78432
+Policyholder Name: Sarah M. Johnson
+Effective Dates: 01/01/2025 - 12/31/2025
+
+INCIDENT INFORMATION
+Date of Loss: 01/10/2025
+Time of Loss: 3:45 PM
+Location: Parking lot of Westfield Mall, 456 Commerce Blvd, Springfield, IL 62704
+Description: While backing out of a parking space, the insured's vehicle made contact with a parked vehicle at low speed. Minor cosmetic damage to rear bumper of insured vehicle. No injuries reported. Weather was clear and dry.
+
+Police Report Number: SPD-2025-0892
+
+INVOLVED PARTIES
+Claimant: Sarah M. Johnson
+Third Parties: Robert K. Williams (owner of parked vehicle)
+Contact Details: Sarah Johnson - (217) 555-0143, sarah.johnson@email.com; Robert Williams - (217) 555-0267
+
+ASSET DETAILS
+Asset Type: Automobile
+Asset ID (VIN): 1HGCM82633A004352
+Make/Model: 2022 Honda Accord
+Estimated Damage: 4500.00
+
+CLAIM INFORMATION
+Claim Type: collision
+Attachments: Photos of damage (3), parking lot surveillance screenshot
+Initial Estimate: 4500.00

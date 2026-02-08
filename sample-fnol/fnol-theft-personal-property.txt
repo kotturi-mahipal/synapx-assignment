@@ -1,0 +1,27 @@
+THEFT CLAIM REPORT
+
+Policy Information:
+Name: Michael Chen
+Policy: RENT-123456789
+
+Date of Loss: 2026-02-05
+Time: Between 7:00 PM and 9:00 PM
+Location: Gym Parking Lot, 45 Fitness Blvd, Austin, TX
+
+Incident Details:
+I went to the gym for a workout. When I returned to my car, I noticed the passenger side window was smashed. My gym bag, which I had left on the floorboard under a jacket, was missing.
+
+Items Stolen:
+1. MacBook Pro 14-inch (2025 model) - Serial #C02XYZ123 - Value: $2,000
+2. iPad Air (5th Gen) - Value: $600
+3. Sony Noise Cancelling Headphones - Value: $350
+4. Leather Messenger Bag - Value: $200
+
+Total Estimated Loss: $3,150
+
+Police Report:
+Filed with Austin PD. Report number 2026-556677.
+
+Contact:
+Email: m.chen88@example.com
+Phone: 555-0377
